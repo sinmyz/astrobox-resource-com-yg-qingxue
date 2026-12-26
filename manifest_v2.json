@@ -1,0 +1,116 @@
+{
+  "item": {
+    "id": "com.yg.qingxue",
+    "restype": "quick_app",
+    "name": "心言心语",
+    "description": "心言心语戴在手腕上的语文轻学习应用。面向中小学生和古诗文爱好者，把通勤、课间、睡前这些零碎时间，变成每天一点语文积累。用途日常积累：每天读一条每日一语，在抬腕之间读一句古诗、一句格言或一段暖心的话。古诗文学习：随时查看古诗、文言和白话释义，适合课前预习、课后复习。写作积累：内置 100 篇初高中作文，按类别查找、参考借鉴。字词复习：查字音、部首和义项，把还没掌握的生字收进生字本。碎片阅读：不用找手机、不用打开网页，手表上就能看，离线也能用。在哪用运行在小米手表、REDMI Watch、小米手环等 Vela 手表/手环上，适配 17 款设备；圆屏、方屏、窄屏手环都有对应布局。内容全部内置，手表单独即可使用，不需要手机常驻。联网搜索是可选功能：手表能联网（或通过手机代理）时，可以搜索更多资料，并把结果保存到手表里离线查看。主要功能每日一语：444 条，含古诗名句、文言名句、心灵鸡汤、名人名言和网络金句；每次打开随机展示，可收藏、可看详情。古诗文：327 首诗词 + 105 篇文言；327 首古诗带逐句白话释义，文言带逐句词意。作文：10 个类别、100 篇完整作文，初中/高中各半，每篇约 600 字。查询：按古诗、文言、字意、作文分类；支持篇名、作者、正文搜索；联网时支持在线搜索并保存资料。字词显微镜：拼音、部首、语境义和其他义项；可加入生字本。收藏与历史：收藏诗文、字词、作文和资料，自动记录查看历史，退出重开后仍保留。设置：三档字号、振动反馈、离线包开关、清空历史。",
+    "preview": [
+      "media/7024.png",
+      "media/7023.png",
+      "media/7022.png",
+      "media/7019.png",
+      "media/7020.png",
+      "media/7021.png",
+      "media/7027.png"
+    ],
+    "icon": "media/7017.png",
+    "cover": "media/7018.jpg",
+    "author": [
+      {
+        "name": "sinmy",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw5": {
+      "version": "2.4.3",
+      "file_name": "downloads/心言心语-rw5-432x514-v2.4.3.rpk",
+      "versionCode": 31
+    },
+    "xmrw5xring": {
+      "version": "2.4.3",
+      "file_name": "downloads/心言心语-rw5esim-432x514-v2.4.3.rpk",
+      "versionCode": 31
+    },
+    "xmrw6": {
+      "version": "2.4.3",
+      "file_name": "downloads/心言心语-rw6-432x514-v2.4.3.rpk",
+      "versionCode": 31
+    },
+    "xmb10": {
+      "version": "2.4.3",
+      "file_name": "downloads/心言心语-band10-212x520-v2.4.3.rpk",
+      "versionCode": 31
+    },
+    "xmb10nfc": {
+      "version": "2.4.3",
+      "file_name": "downloads/心言心语-band10nfc-212x520-v2.4.3.rpk",
+      "versionCode": 31
+    },
+    "xmb10p": {
+      "version": "2.4.3",
+      "file_name": "downloads/心言心语-band10pro-480x336-v2.4.3.rpk",
+      "versionCode": 31
+    },
+    "xmb11": {
+      "version": "2.4.3",
+      "file_name": "downloads/心言心语-band11-212x520-v2.4.3.rpk",
+      "versionCode": 31
+    },
+    "xmb11nfc": {
+      "version": "2.4.3",
+      "file_name": "downloads/心言心语-band11nfc-212x520-v2.4.3.rpk",
+      "versionCode": 31
+    },
+    "xmb9": {
+      "version": "2.4.3",
+      "file_name": "downloads/心言心语-band9-192x490-v2.4.3.rpk",
+      "versionCode": 31
+    },
+    "xmb9p": {
+      "version": "2.4.3",
+      "file_name": "downloads/心言心语-band9p-336x480-v2.4.3.rpk",
+      "versionCode": 31
+    },
+    "xmws3": {
+      "version": "2.4.3",
+      "file_name": "downloads/心言心语-s3-466x466-v2.4.3.rpk",
+      "versionCode": 31
+    },
+    "xmws4xring": {
+      "version": "2.4.3",
+      "file_name": "downloads/心言心语-s4anniv-466x466-v2.4.3.rpk",
+      "versionCode": 31
+    },
+    "xmws441": {
+      "version": "2.4.3",
+      "file_name": "downloads/心言心语-s4mini-466x466-v2.4.3.rpk",
+      "versionCode": 31
+    },
+    "xmws4": {
+      "version": "2.4.3",
+      "file_name": "downloads/心言心语-s4-466x466-v2.4.3.rpk",
+      "versionCode": 31
+    },
+    "xmws541": {
+      "version": "2.4.3",
+      "file_name": "downloads/心言心语-s5mini-466x466-v2.4.3.rpk",
+      "versionCode": 31
+    },
+    "xmws5": {
+      "version": "2.4.3",
+      "file_name": "downloads/心言心语-s5-480x480-v2.4.3.rpk",
+      "versionCode": 31
+    },
+    "vivowgt2": {
+      "version": "2.4.3",
+      "file_name": "downloads/心言心语-vivogt2-432x514-v2.4.3.rpk",
+      "versionCode": 31
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
